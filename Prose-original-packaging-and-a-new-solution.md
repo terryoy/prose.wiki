@@ -43,7 +43,18 @@ The job script is `translations/update_locales`, which use yaml to generate the 
 
 The problem is, **the source files(e.g. "boot.js", "chooseLanguage.js") are "requiring" the files, so it makes some trouble when I tried to re-organize them.
 
+### Major problem
+
+The major problem I'm not happy with is that the "source code" files are not **obviously** separated from the other files.
+
+Also, the "vendor" scripts are not managed by node modules.
+
+These problems become not understandable after some years since their last update. 
+
+So I kind of want to improve that, use a more modern way to manage the Javascript modules.
+
 ## New Packaging
+
 
 
 
