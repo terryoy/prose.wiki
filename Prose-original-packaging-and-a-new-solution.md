@@ -57,7 +57,9 @@ So I kind of want to improve that, use a more modern way to manage the Javascrip
 
 I think [Rollup](http://rollupjs.org/) is a more convenient tool with many file types support, and the modulized plugin system is easy to add optimizations to the build process.
 
+Here are a few plugins I'm trying to use for the building process:
 
+* index HTML([rollup-plugin-index-html](https://www.npmjs.com/package/rollup-plugin-index-html)), export a final index HTML file, handling the file entries for the script and the styles.
 
 
 
