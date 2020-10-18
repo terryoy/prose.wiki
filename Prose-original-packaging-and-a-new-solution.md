@@ -53,7 +53,9 @@ These problems become not understandable after some years since their last updat
 
 So I kind of want to improve that, use a more modern way to manage the Javascript modules.
 
-## New Packaging
+## New Packaging - Rollup
+
+I think [Rollup](http://rollupjs.org/) is a more convenient tool with many file types support, and the modulized plugin system is easy to add optimizations to the build process.
 
 
 
