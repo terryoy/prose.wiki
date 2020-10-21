@@ -49,9 +49,9 @@ The major problem I'm not happy with is that the "source code" files are not **o
 
 Also, the "vendor" scripts are not managed by node modules.
 
-These problems become not understandable after some years since their last update. 
+These problems become more intolerable after some years since their last update. 
 
-So I kind of want to improve that, use a more modern way to manage the Javascript modules.
+So I kind of want to improve that, use a more **modern way** to manage the JavaScript modules.
 
 ## New Packaging - Parcel.js
 
