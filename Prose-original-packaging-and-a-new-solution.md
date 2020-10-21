@@ -53,14 +53,12 @@ These problems become not understandable after some years since their last updat
 
 So I kind of want to improve that, use a more modern way to manage the Javascript modules.
 
-## New Packaging - Rollup
+## New Packaging - Parcel.js
 
-I think [Rollup](http://rollupjs.org/) is a more convenient tool with many file types support, and the modulized plugin system is easy to add optimizations to the build process.
+Considering the zero config tool - [Parcel.js](https://parceljs.org/), it comes in with a lot of features for the ease of pain:
 
-Here are a few plugins I'm trying to use for the building process:
-
-* index HTML([rollup-plugin-index-html](https://www.npmjs.com/package/rollup-plugin-index-html)), export a final index HTML file, handling the file entries for the script and the styles.
-
-
+* `index.html` as an entry. I can simply reuse the original `index.html` as an entry.
+* hash string in the file, for CDN caching.
+* `babel` transpiler, and resource import handling.
 
 
