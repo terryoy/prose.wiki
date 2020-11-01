@@ -1,10 +1,24 @@
 
-## 
+## Router
 
-(The application flow)
+First to look at is the route mappings for the front end application(`app/router.js`):
+
+* `/`(default): start()
+  * 
+* `about(/)`: about()
+* `chooselanguage(/)`: chooseLanguage()
+* `:user(/)`: profile()
+* `:user/:repo(/)`: repo()
+* `:user/:repo/*path(/)`: path()
 
 
+## Views
 
+* **AppView**, the first rendered view.
+  * **LoaderView** (`views/loader.js`)
+  * **SidebarView** (`views/sidebar.js`)
+  * **NavView** (`views/nav.js`)
+* 
 
 
 ## Configuration
