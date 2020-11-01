@@ -3,8 +3,7 @@
 
 First to look at is the route mappings for the front end application(`app/router.js`):
 
-* `/`(default): start()
-  * 
+* `/`(default): start(), rendering the `StartView` page.
 * `about(/)`: about(), rendering the `DocumentationView` page.
 * `chooselanguage(/)`: chooseLanguage(), rendering the `ChooseLanguageView` page.
 * `:user(/)`: profile(), rendering the  `ProfileView` page, including the `SearchView` and the `ReposView` components.
@@ -12,6 +11,8 @@ First to look at is the route mappings for the front end application(`app/router
 * `:user/:repo/*path(/)`: path(), rendering a bunch of functions for editing a repository's content, including:
   * `tree`: repo(), rendering the `RepoView`.
   * `new`, `blob`, `edit`, `preview`: post(), rendering the `FileView` page.
+* (included view): error(), rendering the `NotificationView` page.
+* (included view): initialize(), rendering the `AppView` page.
 
 
 ## Views
