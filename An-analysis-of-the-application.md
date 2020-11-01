@@ -17,11 +17,29 @@ First to look at is the route mappings for the front end application(`app/router
 
 ## Views
 
-* **AppView**, the first rendered view.
+* **AppView**(`views/app.js`), the first rendered view.
   * **LoaderView** (`views/loader.js`)
   * **SidebarView** (`views/sidebar.js`)
   * **NavView** (`views/nav.js`)
-* 
+* **DocumentationView** (`views/documentation.js`)
+* **ChooseLanguageView** (`views/chooselanguage.js`)
+* **ProfileView** (`views/profile.js`)
+  * **HeaderView** (`views/header.js`)
+  * **OrgsView** (`views/sidebar/orgs.js`)
+* **SearchView** (`views/search.js`)
+* **ReposView** (`views/repos.js`)
+* **RepoView** (`views/repo.js`)
+  * **HeaderView** (`views/header.js`)
+  * **FilesView** (`views/files.js`)
+  * **SearchView** (`views/search.js`)
+* **FileView** (`views/file.js`)
+  * **HeaderView** (`views/header.js`)
+  * **ToolbarView** （`views/toolbar.js`)
+  * **MetadataView** (`views/metadata.js`)
+  * **ModalView** (`views/modal.js`)
+* **NotificationView** (`views/notification.js`)
+* **StartView** (`views/start.js`)
+
 
 
 ## Configuration
