@@ -5,11 +5,13 @@ First to look at is the route mappings for the front end application(`app/router
 
 * `/`(default): start()
   * 
-* `about(/)`: about()
-* `chooselanguage(/)`: chooseLanguage()
-* `:user(/)`: profile()
-* `:user/:repo(/)`: repo()
-* `:user/:repo/*path(/)`: path()
+* `about(/)`: about(), rendering the `DocumentationView` page.
+* `chooselanguage(/)`: chooseLanguage(), rendering the `ChooseLanguageView` page.
+* `:user(/)`: profile(), rendering the  `ProfileView` page, including the `SearchView` and the `ReposView` components.
+* `:user/:repo(/)`: repo(), rendering the `RepoView` page, with exception handling.
+* `:user/:repo/*path(/)`: path(), rendering a bunch of functions for editing a repository's content, including:
+  * `tree`: repo(), rendering the `RepoView`.
+  * `new`, `blob`, `edit`, `preview`: post(), rendering the `FileView` page.
 
 
 ## Views
