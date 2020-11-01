@@ -1,5 +1,7 @@
 There are a few tasks in the original packaging functions in the original Prose scripts. It is not like the webpack way of entry files. Instead, it seems a lot of coupling between the source code and the generated code, as it uses different jobs to generate different content.
 
+There are also some info for building and bundling from the original project's [wiki page](https://github.com/prose/prose/blob/master/CONTRIBUTING.md#building--installing).
+
 ## Original packaging
 
 ### 1. entry file and building
