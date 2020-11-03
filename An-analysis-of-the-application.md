@@ -17,7 +17,7 @@ First to look at is the route mappings for the front end application(`app/router
 
 ## Views
 
-* **AppView**(`views/app.js`), the first rendered view.
+* **AppView**(`views/app.js`), the first rendered view _after authenticated_.
   * **LoaderView** (`views/loader.js`)
   * **SidebarView** (`views/sidebar.js`)
     * `views/sidebar/branches.js`
@@ -44,7 +44,7 @@ First to look at is the route mappings for the front end application(`app/router
   * **MetadataView** (`views/metadata.js`)
   * **ModalView** (`views/modal.js`)
 * **NotificationView** (`views/notification.js`)
-* **StartView** (`views/start.js`)
+* **StartView** (`views/start.js`), 
 
 
 
