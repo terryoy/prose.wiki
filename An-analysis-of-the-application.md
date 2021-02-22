@@ -46,7 +46,34 @@ First to look at is the route mappings for the front end application(`app/router
 * **NotificationView** (`views/notification.js`)
 * **StartView** (`views/start.js`), 
 
+## Data Layer
 
+### Collections (like DAO)
+
+* **branch**
+* **commit**
+* **file**
+* **folder**
+* **org**
+* **repo**
+* **user**
+
+### Model (data models)
+
+Mainly Github's data models:
+
+* **branch**
+* **commit**
+* **file**
+* **folder**
+* **org**
+* **repo**
+* **user**
+
+## Translations
+
+* **toolbar**, editor toolbar text
+* **locales** and lang files for different locales
 
 ## Configuration
 
