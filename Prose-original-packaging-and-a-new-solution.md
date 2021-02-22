@@ -63,10 +63,12 @@ Considering the zero config tool - [Parcel.js](https://parceljs.org/), it comes 
 * hash string in the file, for CDN caching.
 * `babel` transpiler, and resource import handling.
 
-Now I still have some work TODO:
 
-* replace "lodash" with "lodash-es"
-* remove "jquery-browserify" as it is already indicated in `parcel`.
-* use build variables(`process.env`) instead of `oauth.json` in "config.js" while building.
-* import "*.html" as text string, using "parcel-plugin-txt"(need to replace file extension with "*.txt")
+### TODO: Refactoring Tasks
+
+* [ ] replace "lodash" with "lodash-es"
+* [ ] remove "jquery-browserify" as it is already indicated in `parcel`.
+* [ ] use build variables(`process.env`) instead of `oauth.json` in "config.js" while building.
+* [ ] import "*.html" as text string, using "parcel-plugin-txt"(need to replace file extension with "*.txt")
+* [ ] code-splitting with parcel
 
