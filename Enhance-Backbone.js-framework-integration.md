@@ -8,14 +8,34 @@ In Backbon.js, there are some major components, which have some default attribut
 
 * **Views**, for rendering views. Attributes are:
   * `el`, automatically lookup the element for render()
-  * `template`, rendering content template string, use `_.template()` to render from **underscore** library
-    * [template language](http://underscorejs.org/#template)
+  * `template`, rendering content template string, 
+    * [template language from "underscore" library](http://underscorejs.org/#template)
+  * `events`, delegates event to method
   * `initialize()`, will be execute in constructor method to do customize initialization
   * `render()`, rendering content into DOM element
-* **Events**
-* **Models**
-* **Collections**
+* **Models**, interactive data and the logic around it
+  * `defaults`, default object key and values
+  * getter and setters
+    * `get()` and `set()`
+  * validations
+  * initializations
+  * conversions
+  * #notes:
+    * it's better to use a namespace for the models. 
+    ```javascript
+      const app = {};
+      app.Todo = Backbone.Model.extend({ ... });
+    ```
+* **Collections**, ordered sets of models
+  * fetch model's data from server
+  * get/set models in collections
+    * `create()`, create a model instance in the collection
+    * `pluck()`
+  * listen for events when model's data change
+  * model's `url` property, being used to save data to server
+  * `localStorage`, being used to save data to local storage
 * **Routers**
+* **Events**
 
 
 ### Rendering Life Cycle
