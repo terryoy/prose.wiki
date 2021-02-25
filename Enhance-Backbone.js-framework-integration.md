@@ -13,6 +13,8 @@ In Backbon.js, there are some major components, which have some default attribut
   * `events`, delegates event to method
   * `initialize()`, will be execute in constructor method to do customize initialization
   * `render()`, rendering content into DOM element
+  * `remove()`
+  * `destroy()`
 * **Models**, interactive data and the logic around it
   * `defaults`, default object key and values
   * getter and setters
@@ -34,9 +36,14 @@ In Backbon.js, there are some major components, which have some default attribut
   * listen for events when model's data change
   * model's `url` property, being used to save data to server
   * `localStorage`, being used to save data to local storage
+  * `fetch()`
+* **Events**, can extend/mixed objects and provide a `pub/sub` behavior pattern.
+  * `on`
+  * `off`
+  * `trigger`
 * **Routers**
-* **Events**
-
+  * `routes`, route mapping: pattern to method name
+  * route function triggers Collection's "reset" event or other..
 
 ### Rendering Life Cycle
 
