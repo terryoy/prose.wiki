@@ -48,17 +48,7 @@ First to look at is the route mappings for the front end application(`app/router
 
 ## Data Layer
 
-### Collections (like DAO)
-
-* **branch**
-* **commit**
-* **file**
-* **folder**
-* **org**
-* **repo**
-* **user**
-
-### Model (data models)
+### Collections (like DAO), and Model (data models)
 
 Mainly Github's data models:
 
