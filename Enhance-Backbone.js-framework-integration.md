@@ -11,10 +11,11 @@ In Backbon.js, there are some major components, which have some default attribut
   * `template`, rendering content template string, 
     * [template language from "underscore" library](http://underscorejs.org/#template)
   * `events`, delegates event to method
-  * `initialize()`, will be execute in constructor method to do customize initialization
+  * `attributes`, will be set as HTML DOM element attributes for the view's `el`(accept object or function)
+  * `constructor()/initialize()`, view customized initialization
+  * `preinitialize()`, initialization logic before `initialize()`
   * `render()`, rendering content into DOM element
-  * `remove()`
-  * `destroy()`
+  * `remove()`, remove's a view and its `el` from the DOM
 * **Models**, interactive data and the logic around it
   * `defaults`, default object key and values
   * getter and setters
@@ -38,12 +39,25 @@ In Backbon.js, there are some major components, which have some default attribut
   * `localStorage`, being used to save data to local storage
   * `fetch()`
 * **Events**, can extend/mixed objects and provide a `pub/sub` behavior pattern.
-  * `on`
-  * `off`
-  * `trigger`
+  * `on()`, listen to events from self object
+  * `off()`, remove callbacks to an event from self object
+  * `once()`, trigger callback once when event from self object is fired
+  * `trigger()`, fire an event
+  * `listenTo()`, listen to events from __other__ object
+  * `stopListening()`, remove callbacks to an event from __other__ object
+  * `listenToOnce()`, trigger callback once when event from __other__ object is fired
+  * [built-in events](https://backbonejs.org/#Events-catalog)
 * **Routers**
   * `routes`, route mapping: pattern to method name
-  * route function triggers Collection's "reset" event or other..
+    * [pattern](https://backbonejs.org/#Router-routes)
+  * `route()`, manually add a route entry
+  * `navigate()`, navigate to another route 
+  * practice: route callback triggers Collection's "reset" event or other..
+
+### Other Components
+
+
+
 
 ### Rendering Life Cycle
 
