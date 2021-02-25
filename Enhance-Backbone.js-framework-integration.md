@@ -4,6 +4,19 @@ The old backbone rendering way is MVC with DOM operations, but now we shall try 
 
 ### Overview
 
+In Backbon.js, there are some major components, which have some default attributes for binding logics.
+
+* **Views**, for rendering views. Attributes are:
+  * `el`, automatically lookup the element for render()
+  * `template`, rendering content template string, use `_.template()` to render from **underscore** library
+    * [template language](http://underscorejs.org/#template)
+  * `initialize()`, will be execute in constructor method to do customize initialization
+  * `render()`, rendering content into DOM element
+* **Events**
+* **Models**
+* **Collections**
+* **Routers**
+
 
 ### Rendering Life Cycle
 
