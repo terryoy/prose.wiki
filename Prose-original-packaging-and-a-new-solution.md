@@ -65,7 +65,7 @@ Considering the zero config tool - [Parcel.js](https://parceljs.org/), it comes 
 
 [Done] Parcel packaging replacement.
 
-Code Splitting in Parcel is tricky, because it uses a
+Code Splitting in Parcel is tricky, because it uses an async API to do so, and it needs to be put in the right place in the current's code, which is written mainly in sync code. 
 
 ### TODO: Refactoring Tasks
 
