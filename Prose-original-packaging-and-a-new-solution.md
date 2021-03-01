@@ -65,6 +65,8 @@ Considering the zero config tool - [Parcel.js](https://parceljs.org/), it comes 
 
 [Done] Parcel packaging replacement.
 
+Code Splitting in Parcel is tricky, because it uses a
+
 ### TODO: Refactoring Tasks
 
 * [Done] replace "lodash" with "lodash-es"
