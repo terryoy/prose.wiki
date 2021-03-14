@@ -4,7 +4,7 @@ The old backbone rendering way is MVC with DOM operations, but now we shall try 
 
 ### Overview
 
-In Backbon.js, there are some major components, which have some default attributes for binding logics.
+In Backbone.js, there are some major components, which have some default attributes for binding logics.
 
 * **Views**, for rendering views. Attributes are:
   * `el`, automatically lookup the element for render()
